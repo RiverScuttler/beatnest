@@ -1,0 +1,751 @@
+*{
+				margin: 0;
+				padding: 0;
+			 font-family: 'Jost', sans-serif;
+}
+nav a{
+				text-decoration: none;
+				color: #000;
+				font-weight: 500;
+}
+.bodyContent{
+				padding-bottom: 90px;
+				box-shadow: 0 2px 3px rgba(0, 0, 0, 0.07);
+}
+
+
+a:hover{
+				color: #ff764d;
+				transition: 0.6s;
+}
+
+
+
+/* navigation start */
+nav{
+				min-height: 50px;
+				display: flex;
+		  	justify-content: space-between;
+				align-items: center;
+				overflow: hidden;
+		  box-shadow: 0 2px 3px rgba(0, 0, 0, 0.1);
+}
+.headLink1 ul li, .headLink2 ul li{
+				list-style: none;
+				display: inline;
+		  padding: 10px;
+				position: relative;
+				font-size: 16px;
+}
+.headLink1, .headLink2{
+				margin: 20px 15px;
+}
+.headLink1{
+			 display: flex;
+			 justify-content: space-between;
+}
+nav .topIcon{
+				font-size: 25px;
+}
+#rotate{
+				transform: rotate(90deg);
+}
+#colorLink{
+				color: rgb(0, 0, 255);
+				font-size: 18px;
+}
+/* nav end */
+
+/* head links */
+.moreLink a{
+				text-decoration: none;
+				color: #000;
+}
+#highlight{
+				color: #ff764d;
+}
+.moreLink ul li{
+			 list-style: none;
+			 display: inline-block;
+			 margin: 30px 15px 30px 30px;
+			 font-size: 16px;
+			 font-weight: 500;
+}
+/* end */
+
+/* header */
+header{
+				height: 500px;
+				width: 800px;
+				background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("images/mainLogo.jpg") no-repeat;
+				background-position: center;
+				background-size: cover;
+				margin-left: 165px;
+			 	margin: 0 auto;
+			 display: flex;
+			 justify-content: center;
+			 	align-items: center;
+			/* 	padding-left: 200px;*/
+			/*	position: absolute;*/
+			/*	left: 50%;
+				transform: translate(47%, 0);*/
+}
+.headTitle{
+				font-size: 60px;
+				color: #ff764d;
+				text-transform: uppercase;
+				
+}
+
+/* contents */
+a {
+				text-decoration: none;
+				color: rgb(0, 0, 255);
+}
+
+.content{
+				width: 680px;
+				margin: 50px auto;				
+}
+.group1{
+				font-size: 20px;
+				font-weight: 500;
+				line-height: 30px;
+}
+.group2{
+				font-size: 13px;
+				font-weight: 400;
+				line-height: 20px;
+}
+
+
+
+.cont1{
+				height: 450px;
+				width: 450px;
+				margin: 60px 0 20px auto;
+				background: #fbffa7;
+			/*display: flex;
+				justify-content: center;
+				align-items: center;*/
+				
+				z-index: 1;
+}
+#red{
+				height: 280px;
+				width: 260px;
+				margin: 80px 40px;
+}
+#bell{
+				height: 300px;
+				width: 390px;
+		  float: left;
+		  margin: 70px auto auto -325px;;
+				z-index: 2;
+}
+
+
+
+figure{
+				width: 600px;
+				height: 350px;
+				margin: 50px auto;
+				z-index: 1;
+}
+.round{
+				width: 50px;
+				height: 50px;
+				margin: 140px 275px;
+				border-radius: 50%;
+}
+#fig{
+				height: 350px;
+				width: 600px;
+				float: left;
+				margin: -350px auto;
+				z-index: 2;
+}
+figcaption{
+				font-size: 11px;
+				font-weight: 400;
+}
+
+
+
+.cont2{
+				height: 600px;
+				width: 500px;
+				margin: 50px auto 50px 0;
+				background: #b6ffc0;
+}
+#red2{
+				height: 280px;
+				width: 300px;
+				margin: 20px 80px;
+}
+#bell2{
+				height: 350px;
+				width: 300px;
+				float: right;
+				filter: grayscale(70%);
+				margin: -435px -210px auto auto;
+}
+#mino{
+				height: 250px;
+				width: 300px;
+				margin: 5px 80px auto 80px;
+}
+
+
+.cont3{
+				height: 450px;
+				width: 420px;
+				background: #d5b3ff;
+				margin: 0 auto;
+}
+#red4{
+				height: 220px;
+				width: 280px;
+				float: left;
+			 margin: 110px auto auto -100px;
+}
+#mino2{
+				height: 370px;
+				width: 340px;
+				float: right;
+				margin: 40px -200px auto auto;
+}
+
+
+.cont4{
+				height: 400px;
+				width: 900px;
+				background: #b1c5ff;
+				margin: 50px auto auto;
+				border: 0.01px solid #d8d8d8;
+}
+#mino3{
+				height: 400px;
+				width: 450px;
+}
+.inpara{
+				width: 265px;
+				float: right;
+				margin: 115px 90px auto auto;
+				z-index: 3;
+}
+.inpara p{
+				font-size: 18px;
+				font-weight: 500;
+				line-height: 30px;
+}
+.inpara a{
+				text-decoration: none;
+				font-size: 16px;
+}
+
+
+/* Footer */
+.ableton{
+				font-size: 40px;
+				font-weight: 500;
+				color: #000;
+				margin: 80px auto 60px 40px;
+}
+
+
+.cont5{
+				height: 120px;
+				margin: auto 40px;
+				display: flex;
+				justify-content: space-between;
+}
+
+.row1{
+				height: 120px;
+				width: 200px;
+}
+.row1 ul li{
+				list-style: none;
+}
+.row1 ul li a{
+				font-size: 15px;
+				font-weight: 400;
+				color: #000;
+				text-decoration: none;
+				word-spacing: 3px;
+				line-height: 20px;
+}
+.inside-box{
+				height: 40px;
+				width: 170px;
+			 display: flex;
+			 justify-content: space-between;
+				margin: 10px auto auto 0;
+}
+.inside-box img{
+				height: 30px;
+				width: 30px;
+}
+
+.row2{
+				height: 120px;
+				width: 250px;
+}
+.row2 p{
+				font-weight: 500;
+}
+.row2 ul li{
+				list-style: none;
+}
+.row2 ul li a{
+				font-size: 15px;
+				font-weight: 400;
+				color: #000;
+				text-decoration: none;
+				word-spacing: 3px;
+				line-height: 20px;
+}
+
+.row3{
+				height: 120px;
+				width: 370px;
+}
+.bold{
+				font-weight: 500;
+}
+.row3 input{
+				height: 30px;
+				width: 255px;
+				padding-left: 5px;
+				background-color: rgba(0, 0, 0, 0.05);
+				border: 1px solid rgba(0, 0, 0, 0.05);
+				margin: 10px auto auto auto;
+}
+
+.row3 button{
+				height: 30px;
+				width: 100px;
+				color: #fff;
+				background: #4740ff;
+				border: 1px solid #4740ff;
+}
+
+
+
+.cont6{
+				height: 120px;
+				margin: 20px 40px;
+				display: flex;
+				justify-content: space-between;
+}
+.langBox, .locBox{
+				height: 30px;
+				width: 140px;
+				font-weight: 500;
+}
+
+
+.cont7{
+				height: 30px;
+				margin: 20px 50px 70px 35px;
+			 display: flex;
+				justify-content: space-between;
+}
+.row1 ul li{
+				display: inline;
+}
+.first{
+				width: 550px;
+}
+.first ul li{
+				list-style: none;
+				display: inline;
+		  padding: 5px;
+				position: relative;
+				font-size: 12px;
+				font-weight: 500;
+}
+.first ul li a{
+				color: #000;
+}
+.second{
+				width: 120px;
+				display: flex;
+				justify-content: space-between;
+				align-items: center;
+}
+.MnB{
+				font-size: 12px;
+				font-weight: 500;
+}
+.second .bottomIcon{
+				font-size: 17px;
+}
+
+
+
+#timesMenu, #barMenu{
+				display: none;
+}
+
+
+
+
+
+
+
+/* FOR SMALL SCREENS */
+@media (max-width: 700px) {
+				nav{
+								height: 40px;
+				}
+				
+				
+				.headLink1 .topIcon{
+								display: none;
+				}
+				.headLink1 ul li{
+								display: block;
+								font-size: 15px;
+								width: 175px;
+								padding-left: 20px;
+								transition: 0.6s;
+				}	
+				.headLink1 ul li:hover{
+    					background: #6b838f;
+    					border-radius: 5px;
+				}
+				.headLink1 ul li:active{
+    					background: #ff764d;
+    					border-radius: 5px;
+				}
+
+				#timesMenu{
+								display: block;
+								font-size: 22px;
+								font-weight: 100;
+								padding-left: 5px;
+				}
+				
+				.headLink1{
+								position: absolute;
+								height: 100vh;
+								width: 200px;
+								float: left;
+								top: -20px;
+								left: -300px;
+								padding: 10px;
+								text-align: left;
+								background: #ececec;
+								display: block;
+								transition: 0.5s;
+								z-index: 5;
+				}
+				.headLink1 ul{
+								margin-top: 20px;
+								width: 185px;
+				}
+							
+				#barMenu{
+								display: block;
+								padding-left: 10px;
+								font-size: 22px;
+				}
+				
+				
+				.headLink2{
+								margin-right: 5px;
+				}
+				#colorLink{
+								font-size: 14px;
+				}
+				.headLink2 ul li{
+								font-size: 13px;
+				}
+				
+				
+				.moreLink ul li{
+			 				margin: 30px 15px 30px 10px;
+				  	 font-size: 15px;
+				}
+				
+				
+				header{
+								height: 400px;
+								width: 340px;
+				}
+				.headTitle{
+								font-size: 40px;
+				}
+				
+				
+				
+				.content{
+								width: 330px;
+				}
+				.group1{
+								font-size: 20px;
+								font-weight: 600;
+								line-height: 30px;
+				}
+				.group2{
+								font-size: 16px;
+								font-weight: 400;
+								line-height: 30px;
+				}
+				
+				
+				.cont1{
+								height: 180px;
+								width: 180px;
+						  	z-index: 1;
+				}
+				#red{
+								height: 130px;
+								width: 100px;
+								margin: 25px 50px;
+								z-index: 2;
+				}
+				#bell{
+								height: 130px;
+								width: 180px;
+		  				 float: left;
+		   				margin: -159px auto auto -150px;;
+								z-index: 3;
+				}
+				
+				
+				
+				figure{
+								width: 280px;
+								height: 150px;
+								margin: 50px auto;
+								z-index: 1;
+				}
+				.round{
+								width: 40px;
+								height: 40px;
+								margin: -75px 120px;
+								border-radius: 50%;
+				}
+				#fig{
+								height: 150px;
+								width: 280px;
+								float: left;
+								margin: -30px auto;
+								z-index: 2;
+				}
+				figcaption{
+								font-size: 6px;
+								font-weight: 400;
+								margin: 122px auto;
+				}
+				
+				
+				
+				
+				.cont2{
+								height: 350px;
+								width: 220px;
+								margin: 10px auto 10px 0;
+								background: #b6ffc0;
+				}
+				#red2{
+								height: 160px;
+								width: 120px;
+								margin: 10px 20px;
+				}
+				#bell2{
+								height: 200px;
+								width: 170px;
+								float: right;
+								filter: grayscale(70%);
+								margin: -120px -100px;
+				}
+				#mino{
+								height: 160px;
+								width: 120px;
+								margin: -5px 20px 10px 20px;
+				}
+				
+				
+				
+				.cont3{
+								height: 220px;
+								width: 200px;
+								background: #d5b3ff;
+								margin: 0 auto;
+				}
+				#red4{
+								height: 90px;
+								width: 130px;
+								float: left;
+							 margin: 60px auto auto -60px;
+				}
+				#mino2{
+								height: 180px;
+								width: 150px;
+								float: right;
+								margin: 20px -80px auto auto;
+				}
+				
+				
+				
+				.cont4{
+								height: 460px;
+								width: 340px;
+								background: #b1c5ff;
+								margin: 50px auto auto;
+								border: 0.01px solid #d8d8d8;
+				}
+				#mino3{
+								height: 230px;
+								width: 340px;
+				}
+				.inpara{
+								width: 320px;
+								float: right;
+								margin: 20px 9px auto -30px;
+								z-index: 3;
+				}
+				.inpara p{
+								font-size: 20px;
+								font-weight: 500;
+								line-height: 30px;
+				}
+				.inpara a{
+								text-decoration: none;
+								font-size: 18px;
+				}
+				
+				
+				
+				/* Footer */
+				.ableton{
+								font-size: 35px;
+								font-weight: 500;
+								color: #000;
+								margin: 80px auto 60px 10px;
+								width: 338px;
+				}
+				
+				.cont5{
+								width: 338px;
+								height: 280px;
+								margin: 220px auto auto 10px;
+								padding-top: 0px;
+								display: flex;
+								display: block;
+				}
+				
+				#r3{
+								float: top;
+								width: 338px;
+								margin: -425px auto 25px 0px;
+				}
+				#r3 p{
+								line-height: 25px;
+				}
+				#r3 input{
+								width: 230px;
+								height: 35px;
+				}
+				#r3 button{
+								width: 97px;
+								height: 35px;
+				}
+				
+				#c5r1{
+								height: 100px;
+						  	width: 200px;
+				}
+				#c5r1 ul li{
+								display: block;
+				}
+				#c5r1 ul li a, #c5r2 ul li a{
+								line-height: 25px;
+				}
+				#c5r2{
+								height: 100px;
+						  	width: 300px;
+						  	margin-top: 45px;
+				}
+
+				
+				.cont6{
+								width: 338px;
+								height: 310px;
+								display: flex;
+								display: block;
+								margin: 0 auto auto 10px;
+				}
+				#cr2{
+								margin-top: -20px;
+				}
+				#cr3{
+								width: 338px;
+								margin-top: -30px;
+				}
+				#cr3 select{
+								display: block;
+								margin-top: 5px;
+				}
+				
+				
+				
+				.cont7{
+								width: 338px;
+								display: block;
+								margin: auto 10px auto;
+				}
+				#cf1{
+								width: 338px;
+								margin-bottom: 25px;
+				}
+				
+				#cf2{
+								width: 140px;
+								display: flex;
+								flex-direction: row-reverse;
+								margin-bottom: 25px;
+				}
+				#cf1 ul li{
+								display: block;
+				}
+				#cf1 ul li a{
+								color: #000;
+								font-weight: 500;
+				}
+			.MnB{
+							font-size: 15px;
+			}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
